@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R. Nthish Kumar | Portfolio</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Share+Tech+Mono&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Overlay -->
+    <div class="background-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">RNK<span class="dot">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <span class="greeting">Hello, I'm</span>
+            <h1 class="hero-name">R. Nthish Kumar</h1>
+            <h2 class="hero-role">Student & <span class="typing-text">Web Designer</span></h2>
+            <p class="hero-description">
+                1st Year B.E. CSE (AI/ML) Student at Vellore.
+                Passionate about Digital Marketing and crafting immersive Web Experiences.
+            </p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn primary-btn">Contact Me</a>
+                <a href="#about" class="btn secondary-btn">About Me</a>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <!-- 3D Tilt Card -->
+            <div class="tilt-card" data-tilt>
+                <div class="card-content">
+                    <div class="card-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Future AI Engineer</h3>
+                    <p>Building the bridge between creativity and logic.</p>
+                    <div class="tech-stack-icons">
+                        <i class="fab fa-html5"></i>
+                        <i class="fab fa-css3-alt"></i>
+                        <i class="fab fa-js"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        I am currently pursuing my <strong>Bachelor of Engineering in Computer Science (AI/ML)</strong>
+                        at Vellore.
+                        As a first-year student, I am deeply exploring the world of technology, specifically bridging
+                        the gap between
+                        <strong>Artificial Intelligence</strong> and human-centric design.
+                    </p>
+                    <p>
+                        Beyond my coursework, I am actively learning <strong>Digital Marketing</strong> and <strong>Web
+                            Designing</strong>.
+                        I believe in creating digital solutions that are not only functional but also visually stunning
+                        and user-friendly.
+                    </p>
+                </div>
+                <!-- Another Tilt Element for visual balance -->
+                <div class="about-visual tilt-element">
+                    <div class="stat-card">
+                        <h3>Education</h3>
+                        <p>B.E. CSE (AI/ML)</p>
+                        <span>Vellore (1st Year)</span>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Focus</h3>
+                        <p>Web Design</p>
+                        <span>& Digital Marketing</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-wrapper">
+                <div class="skill-category">
+                    <h3>Technical</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span>HTML5 & CSS3</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>JavaScript</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Python (Basics)</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 60%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Other</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Digital Marketing</span>
+                        <span class="tag">UI/UX Basics</span>
+                        <span class="tag">Problem Solving</span>
+                        <span class="tag">Communication</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <p>Interested in collaborating or have a question? Feel free to reach out!</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="mailto:contact@example.com" class="social-icon"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 R. Nthish Kumar. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
